@@ -1,19 +1,19 @@
 <div align="center">
 
-![Intro](./assets/hero.svg?v=2)
+![Intro](./assets/hero.svg?v=3)
 
-![About](./assets/about-life.svg?v=2)
+![About](./assets/about-life.svg?v=3)
 
-![Stack](./assets/stack.svg?v=2)
+![Stack](./assets/stack.svg?v=3)
 
-![ID](./assets/id-dashboard.svg?v=2)
+![ID](./assets/id-dashboard.svg?v=3)
 
-![Connect](./assets/connect.svg?v=2)
+![Connect](./assets/connect.svg?v=3)
 
 </div>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/h-h-hemanthkumar"><b>LinkedIn</b></a> ·
+  <a href="https://www.linkedin.com/in/h-h-hemanth-kumar"><b>LinkedIn</b></a> ·
   <a href="mailto:hemantharish04@gmail.com"><b>Email</b></a> ·
   <a href="https://github.com/ByteAcumen"><b>GitHub</b></a> ·
   <a href="https://hemant-kr.netlify.app/"><b>Portfolio</b></a> ·
