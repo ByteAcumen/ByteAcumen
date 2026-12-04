@@ -57,7 +57,7 @@
 <text x="48" y="392" font-size="17" fill="#f3f1ff" fill-opacity=".78" class="sans">I build scalable web platforms, cloud infrastructure and intelligent systems.</text>
 <g class="sans" font-size="13" fill="#f3f1ff">
 <rect x="48" y="408" width="170" height="26" rx="13" fill="#ffffff" fill-opacity=".06" stroke="#2bd9ff" stroke-opacity=".5"/><text x="66" y="425">📍 Bengaluru, India</text>
-<rect x="228" y="408" width="250" height="26" rx="13" fill="#ffffff" fill-opacity=".06" stroke="#ff4f8b" stroke-opacity=".5"/><text x="246" y="425">⚙️ DevOps Apprentice @ Alcon</text>
+<rect x="228" y="408" width="250" height="26" rx="13" fill="#ffffff" fill-opacity=".06" stroke="#ff4f8b" stroke-opacity=".5"/><text x="246" y="425">⚙️ DevOps · Full-Stack · AI/ML</text>
 </g>
 <g transform="translate(745 215)">
 <animateTransform attributeName="transform" type="translate" values="745 215;745 203;745 215" dur="5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
